@@ -1,0 +1,8 @@
+node_modules/
+.env
+tmp/
+DataSheet.csv
+README11.md
+result-task1.md
+result-task2.md
+TASK.md
